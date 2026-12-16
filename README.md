@@ -17,9 +17,10 @@ Si vous préférez une adresse secondaire (`https://VOTRE-COMPTE.github.io/portf
 | Fichier | Rôle |
 |---|---|
 | `index.html` | la page d'accueil : qui vous êtes, vos projets, votre parcours, vos compétences, votre contact |
-| `style.css` | la mise en page ; vous n'avez pas besoin d'y toucher |
+| `style.css` | la mise en page, façon CV LaTeX (moderncv) : fond blanc, une couleur d'accent bleu marine, dates et intitulés dans une colonne de gauche, une seule colonne sur téléphone, version imprimable sur une feuille ; vous n'avez pas besoin d'y toucher |
+| `fonts/` | la police Computer Modern Unicode Sans (CMU Sans Serif), licence SIL Open Font License (`fonts/OFL-CMU.txt`) ; à garder avec le site |
 | `projets/score-defaut.html` | une fiche de projet sur le gabarit du cours ; copiez-la pour chaque projet |
-| `cv/cv.pdf` | votre CV, à déposer (voir `cv/README.md`) |
+| `cv/cv.pdf` | un CV d'exemple « CV à venir », à remplacer par le vôtre sous le même nom (voir `cv/README.md`) |
 
 ## Ce qui fait la différence pour un recruteur
 
@@ -32,4 +33,5 @@ Si vous préférez une adresse secondaire (`https://VOTRE-COMPTE.github.io/portf
 
 - Un nom de domaine à vous (`prenom-nom.fr`) : **Settings** → **Pages** → *Custom domain*, puis un enregistrement CNAME chez votre registrar.
 - Une version anglaise : copiez `index.html` en `en/index.html` et ajoutez un lien « English » dans la navigation.
-- Le HTML et le CSS de ce gabarit sont libres (licence MIT) : gardez la sobriété, changez le reste.
+- Le HTML et le CSS de ce gabarit sont libres (licence MIT) ; la police garde sa propre licence (SIL OFL). Votre contenu (textes, CV, photo) reste à vous : gardez la sobriété, changez le reste.
+- Pour changer la couleur d'accent, modifiez la seule ligne `--accent` en haut de `style.css`.
